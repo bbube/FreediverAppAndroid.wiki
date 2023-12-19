@@ -1,7 +1,9 @@
 Welcome to the FreediverAppAndroid wiki!
 
 To get an Impression for the App there are several pictures with text decribing the developed Android App.
+The general communication schematic is below. After this we go into more detail about the app itself and explain for each screen the different information shown and how the are interpreted.
 
+![[https://github.com/bbube/App Screenshots/Dive computer App and Firebase communication schema.PNG]]
 
 The implementation of an app with a connection to the cloud enables the researcher to collect data centrally in the cloud. In addition, potential private users can also benefit from the advantages of the app insofar as the data collected can be stored on the smartphone and used elsewhere or processed in the app. In order to make the app future-proof and adaptable, it was developed in C# in combination with the Xamarin mobile framework. This combination allows to create native Android apps supported by the feature rich .NET Framework from Microsoft. To store the collected Data and to minimize the costs of Development, the Firebase NoSQL database solution from Google was used.
 Firebase provides the possibility to create a document-based database that stores data in the popular and commonly used JSON file format. A big advantage of using Firebase is that it can be used without any cost to a certain degree that didn´t exceed the dimensions of this project. Another noteworthy advantage is, that the Firebase cloud servers are hosted all around the world and provide a high availability, which is a good foundation for international studies. Since Firebase provides easy to use API´s for almost any popular programming language including C#, it could be easily integrated into the app environment. 
