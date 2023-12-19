@@ -9,7 +9,7 @@ The implementation of an app with a connection to the cloud enables the research
 Firebase provides the possibility to create a document-based database that stores data in the popular and commonly used JSON file format. A big advantage of using Firebase is that it can be used without any cost to a certain degree that didn´t exceed the dimensions of this project. Another noteworthy advantage is, that the Firebase cloud servers are hosted all around the world and provide a high availability, which is a good foundation for international studies. Since Firebase provides easy to use API´s for almost any popular programming language including C#, it could be easily integrated into the app environment. 
 The next step was to build a wrapper class around that API to create a flexible layer of communication with the backend that can be used at any point inside the app that needed to establish a connection to the database. This was achieved using a NuGet Package inside Visual Studio that is called Xamarin.Firebase.Firestore[27]. In addition, the app enables to enrich the collected data from previous dives with geo location and weather data, that can be retrieved as far as the user has a working internet connection while creating a dive session dataset from the app side. Regarding the data transmission between the dive computer and the app, the initial approach was to use Bluetooth. That approach turned out to be quite slow and unstable so that the next decision was to change the transmission process to a TCP/IP solution that made use of WIFI. In this next iteration, the goal was to set up the dive computer as a WIFI access point. Besides that, the dive computer also runs an FTP server implementation that is capable of all relevant file operations for this project like uploading, downloading and renaming files that are stored on the SD-Card inside the dive computer.
 
-
+[[/App Screenshots/Login screen register screen and restore account screen.PNG|Login screen register screen and restore account screen]]
 
 When the app is started the login screen is shown. Inside the login screen, the user has the possibility to enter his login credentials and log into the app or to register a new profile using the register button right below the login button. By clicking on the link “Can´t login?”, the user is also able to restore the password for his profile.
 
@@ -20,7 +20,7 @@ On the register screen a user can register a new profile by filling the registra
 
 On the restore account screen, a user can enter his registered email-address to receive a new temporary password to be able to log into his account again. When the entered email-address was valid and registered in the cloud database, the new password will be sent via email using a SMTP mail server. The user can then press the back button to return to the login screen and login to his account with the new password.
 
-
+[[/App Screenshots/Welcome screen Sidebar screen and account information screen.PNG|Welcome screen, Sidebar screen and account information screen]]
 
 After the user has logged in successfully, the home screen is shown. This screen consists of the app logo and welcome message that prints the name of the current user that is logged in. Below the welcome message, there is a chart that holds some statistical values that are derived from all the session data which is linked with the current user. The chart lists the total number of all sessions a user has completed, the total dive time of all sessions in minutes, the duration of the longest dive session the user has completed such as the total minimum and maximum temperature values of all sessions.
 
@@ -33,7 +33,7 @@ The sidebar is the key navigation point of the app. It contains a list of menu e
 The account screen displays all the data that the user provided when registering a new profile for the app. The user can view his email address, first name, last name, birth date, height, weight and gender. The purpose of this site was to be able to verify the given data after registration and to be able to change it in case someone did a wrong input and wants to change it afterwards or if some of the constitution related values like the weight changed. This can be done by clicking on the pencil icon at the right side of any entry inside the presented data table. The app will then open the corresponding dialog to change the value of the specific field the user wants to change and this value will then be updated inside the database after accepting the dialog. An option to delete the account itself is also given by the red "Delete Account" button. This will only delete the profile for example if a participant of a dive study doesn´t want to use this account any longer. However, the dive data that was collected with this profile will remain inside the database for future study evaluation but in an anonymized way so that there is no link to a specific user account any longer.
 
 
-
+[[/App Screenshots/Dive session screen session overview screen and detailed dive screen.PNG|Dive session screen, session overview screen and detailed dive screen]]
 
 
 The dive session page contains a list of all saved sessions. Each session is named with its date and location (if available). On the bottom right corner is the button to create a new session. By clicking on a specific session in the list it can be viewed in more detail.
@@ -50,7 +50,7 @@ This screen shows the most relevant data that belongs to a session. In the upper
 The screen contains a graph in the upper area that displays the change in depth over time for that dive. Beneath that the most relevant information of that dive are listed: The maximum depth, the duration, the minimal and maximal heart frequency and the minimal and maximal oxygen saturation of the diver.
 
 
-
+[[/App Screenshots/Add dive session Transfer screen and app settings screen.PNG|Add dive session, Transfer screen and app settings screen]]
 
 This Page is used to collect data that can’t be obtained with the esp. These include weather and location.  The user will add a session with the current date and the app will try to retrieve the missing data. After that it will either combine this information with an existing dive session with the same date or if there is none it will create a new one. In this case the app can integrate the data from the ESP at the point of transmission.
 
